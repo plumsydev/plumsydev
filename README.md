@@ -17,7 +17,7 @@
 /* -----------|---------------------|----------------- */
 /* 0x00004A21 |  neptune-waf.app    |   [ RUNNING ]    */
 /* 0x00001B9A |  antasia.fr         |   [ RUNNING ]    */
-/* 0x0000C132 |  antasia.cloud      |   [ BUILDING ]   */
+/* 0x0000C132 |  antasia.cloud      |   [ RUNNING ]   */
 
 namespace Identity {
     struct Profile {
