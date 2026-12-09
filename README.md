@@ -15,9 +15,10 @@
 
 /* Address    |    Project Name     |      Status      */
 /* -----------|---------------------|----------------- */
-/* 0x00004A21 |  neptune-waf.app    |   [ RUNNING ]    */
-/* 0x00001B9A |  antasia.fr         |   [ RUNNING ]    */
-/* 0x0000C132 |  antasia.cloud      |   [ RUNNING ]   */
+/* 0x00004A21 |  infraflow.app      |   [ RUNNING ]    */
+/* 0x00008B7C |  antasia.cloud      |   [ RUNNING ]    */
+/* 0x00001B9A |  antasia.network    |   [ RUNNING ]    */
+/* 0x0000C132 |  whythis.host       |   [ RUNNING ]    */
 
 namespace Identity {
     struct Profile {
